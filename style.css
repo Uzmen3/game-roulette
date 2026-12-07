@@ -1,0 +1,263 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0d0b16;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 700px;
+}
+
+h1 {
+    font-size: 42px;
+    color: #b58aff;
+    letter-spacing: 4px;
+    text-shadow: 0 0 15px #8b45ff;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #aaa0bd;
+    margin-bottom: 35px;
+}
+
+.game-card {
+    background: #191427;
+    border: 1px solid #7040ad;
+    border-radius: 18px;
+    padding: 40px 25px;
+    box-shadow: 0 0 25px rgba(139, 69, 255, 0.2);
+}
+
+.game-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.game-card h2 {
+    color: #d5baff;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.game-card p {
+    color: #aaa0bd;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.category-btn {
+    background: #292039;
+    color: #cbb6eb;
+    border: 1px solid #7040ad;
+    padding: 10px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-btn:hover {
+    background: #49306d;
+}
+
+.category-btn.active {
+    background: #8b45ff;
+    color: white;
+    box-shadow: 0 0 12px rgba(139, 69, 255, 0.6);
+}
+
+#pickButton {
+    background: #8b45ff;
+    color: white;
+    border: none;
+    padding: 16px 35px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#pickButton:hover {
+    background: #a56bff;
+    box-shadow: 0 0 20px #8b45ff;
+    transform: scale(1.05);
+}
+
+button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+.footer {
+    margin-top: 30px;
+    color: #716782;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    .game-card {
+        padding: 30px 15px;
+    }
+
+    .category-btn {
+        padding: 9px 12px;
+    }
+}
+
+.extra-card {
+    background: #191427;
+    border: 1px solid #7040ad;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 20px;
+    box-shadow: 0 0 18px rgba(139, 69, 255, 0.12);
+}
+
+.extra-card h2 {
+    color: #d5baff;
+    margin-bottom: 20px;
+}
+
+input,
+select {
+    background: #292039;
+    color: white;
+    border: 1px solid #7040ad;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 5px;
+    font-size: 14px;
+    max-width: 100%;
+}
+
+input::placeholder {
+    color: #aaa0bd;
+}
+
+#addGameButton {
+    background: #8b45ff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#addMessage {
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+#recentGames {
+    list-style: none;
+    color: #aaa0bd;
+    text-align: left;
+}
+
+#recentGames li {
+    background: #292039;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 8px 0;
+}
+
+@media (max-width: 500px) {
+    input,
+    select {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    #addGameButton {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+/* Background glow */
+body {
+    background:
+        radial-gradient(
+            circle at 50% 20%,
+            #24143d 0%,
+            #0d0b16 65%
+        );
+}
+
+/* Main card animation */
+.game-card {
+    animation: fadeIn 0.8s ease;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.game-card:hover {
+    box-shadow: 0 0 35px rgba(139, 69, 255, 0.35);
+}
+
+/* Page entrance */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* New game selection animation */
+.game-result {
+    animation: resultPop 0.4s ease;
+}
+
+@keyframes resultPop {
+    0% {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Smooth button transitions */
+button {
+    transition: all 0.25s ease;
+}
+
+button:active {
+    transform: scale(0.96);
+}

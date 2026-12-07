@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Roulette | Random Game Picker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>GAME ROULETTE</h1>
+        <p class="subtitle">Can't decide what to play? Let fate choose.</p>
+
+        <section class="game-card">
+
+            <div class="game-icon">🎮</div>
+
+            <h2 id="gameName">Ready to Play?</h2>
+
+            <p id="gameDescription">
+                Choose a category and discover your next game.
+            </p>
+
+            <div class="categories">
+                <button class="category-btn active" data-category="All">
+                    All Games
+                </button>
+
+                <button class="category-btn" data-category="FPS">
+                    FPS
+                </button>
+
+                <button class="category-btn" data-category="Sandbox">
+                    Sandbox
+                </button>
+
+                <button class="category-btn" data-category="Adventure">
+                    Adventure
+                </button>
+
+                <button class="category-btn" data-category="Sports">
+                    Sports
+                </button>
+            </div>
+
+            <button id="pickButton">PICK A GAME</button>
+
+        </section>
+
+       
+<!-- Add Your Own Game -->
+<section class="extra-card">
+    <h2>Add Your Own Game</h2>
+
+    <input
+        type="text"
+        id="customGame"
+        placeholder="Enter a game name..."
+    >
+
+    <select id="customCategory">
+        <option value="FPS">FPS</option>
+        <option value="Sandbox">Sandbox</option>
+        <option value="Adventure">Adventure</option>
+        <option value="Sports">Sports</option>
+    </select>
+
+    <button id="addGameButton">ADD GAME</button>
+
+    <p id="addMessage"></p>
+</section>
+
+<!-- Recently Picked -->
+<section class="extra-card">
+    <h2>Recently Picked</h2>
+    <ul id="recentGames">
+        <li>No games picked yet.</li>
+    </ul>
+</section>
+
+<p class="footer">Your next adventure starts here.</p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+</p>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
